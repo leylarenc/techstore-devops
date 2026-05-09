@@ -1,0 +1,19 @@
+@"
+venv/
+__pycache__/
+*.pyc
+.coverage
+htmlcov/
+.pytest_cache/
+.env
+.DS_Store
+"@ | Set-Content .gitignore@"
+venv/
+__pycache__/
+*.pyc
+.coverage
+htmlcov/
+.pytest_cache/
+.env
+.DS_Store
+"@ | Set-Content .gitignore
